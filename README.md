@@ -10,3 +10,4 @@ Abra o seu terminal e execute:
 git clone https://github.com/g257633/archlinux-dotfiles-setup.git
 cd archlinux-dotfiles-setup
 bash install.sh
+```

@@ -16,7 +16,6 @@ ghostty
 git
 gnuplot
 greetd
-greetd-regreet
 inetutils
 less
 libqalculate
@@ -27,6 +26,7 @@ neovim
 network-manager-applet
 niri
 noctalia
+noctalia-greeter
 noto-fonts-cjk
 noto-fonts-emoji
 pacman-contrib
