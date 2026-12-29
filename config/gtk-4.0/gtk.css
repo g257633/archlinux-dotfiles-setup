@@ -1,1 +1,12 @@
 @import url("noctalia.css");
+
+/* zathura 2026.12.22 transparency workaround (upstream: pwmt/zathura#1103).
+   Works before and after the fix: zathura's own CSS (priority 801) still wins for #zathura once fixed. */
+#zathura {
+  background-color: transparent;
+  background-image: none;
+}
+#zathura > overlay {
+  background-color: transparent;
+  background-image: none;
+}

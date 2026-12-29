@@ -1,3 +1,5 @@
 include noctaliarc
+# Use noctaliarc's transparent recolor-lightcolor for PDF pages (allows background blur to show through)
+set recolor true
 set synctex true
 set synctex-editor-command "texstudio --line %{line} %{input}"
